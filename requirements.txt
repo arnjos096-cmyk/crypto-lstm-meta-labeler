@@ -1,0 +1,14 @@
+torch
+scikit-learn
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+SQLAlchemy
+pytest
+httpx
+apscheduler
+transformers
+newsapi-python
+websockets
